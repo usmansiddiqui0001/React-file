@@ -44,6 +44,7 @@ npx expo start
 
 
 
+<img width="1024" height="1024" alt="Offline AI Language Translator UI" src="https://github.com/user-attachments/assets/fb8c55ae-3acf-41d2-969e-ff871d939b90" />
 
 
 
